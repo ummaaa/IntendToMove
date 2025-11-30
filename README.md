@@ -6,7 +6,7 @@
     <a href='https://neurips.cc/virtual/2025/loc/san-diego/poster/121855'><img src='https://img.shields.io/badge/NeurIPS-Page-blueviolet'></a> &nbsp; 
 </h3>
 
-<h4 align="center">
+<p align="center">
     <a href="https://ummaaa.github.io/">Ryo Umagami</a><sup>1</sup>&emsp;
     <a href="https://www.mi.t.u-tokyo.ac.jp/en/members/">Liu Yue</a><sup>1</sup>&emsp;
     <a href="https://xg-chu.site/">Xuangeng Chu</a><sup>1</sup>&emsp;
@@ -22,7 +22,7 @@
     <sup>2</sup>Tokyo Denki University,
     <sup>3</sup>Nanyang Technological University,
     <sup>4</sup>RIKEN AIP
-</h4>
+</p>
 
 <h3 align="center">
     🥳 NeurIPS 2025 Datasets and Benchmarks Track 🥳
@@ -33,7 +33,9 @@
         <img src="./assets/teaser.png" alt="drawing" width="960"/>
     </div>
     <br>
+    <b>
     Intend to Move (I2M) is a new multimodal dataset for embodied AI, designed for intention-aware human motion understanding in real-world environments. 
+    </b>
     <br>
     I2M includes diverse modalities: 3D human motion, multi-view RGB-D video, 3D point cloud & mesh, and intention text.
 </div>
